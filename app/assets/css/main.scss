@@ -1,0 +1,190 @@
+// ============================================================
+// MAISON SANKOFA — Design System
+// Adapté du design system VALOREX (--vx-*) en palette Sankofa :
+// or, terracotta, noir profond, crème. Thème sombre par défaut,
+// thème clair chaleureux via prefers-color-scheme.
+// ============================================================
+
+:root {
+  // --- Or / marque ---
+  --msk-or: #d4a017;
+  --msk-or-d: #a97c0e;
+  --msk-or-l: #eabf4b;
+  --msk-or-soft: rgba(212, 160, 23, 0.14);
+  --msk-terra: #b5541c;
+  --msk-terra-d: #8f3f12;
+
+  // --- Neutres sombres (thème sombre par défaut) ---
+  --msk-bg: #12100c;
+  --msk-bg-2: #1a160f;
+  --msk-bg-3: #241e13;
+  --msk-line: rgba(212, 160, 23, 0.16);
+  --msk-line-soft: rgba(212, 160, 23, 0.09);
+
+  // --- Textes ---
+  --msk-text: #f3ecdd;
+  --msk-text-2: #c9bfa8;
+  --msk-text-3: #948b74;
+  --msk-text-on-or: #1c1408;
+
+  // --- Sémantique ---
+  --msk-success: #6fbf73;
+  --msk-danger: #e06455;
+  --msk-info: #6fa8d0;
+
+  // --- Radius / ombres / transitions ---
+  --msk-r-sm: 8px;
+  --msk-r: 14px;
+  --msk-r-lg: 22px;
+  --msk-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+  --msk-shadow-or: 0 8px 28px rgba(212, 160, 23, 0.22);
+  --msk-t: 0.22s cubic-bezier(0.4, 0, 0.2, 1);
+
+  // --- Alias (compat avec les patterns VALOREX) ---
+  --brand: var(--msk-or);
+  --text: var(--msk-text);
+  --danger: var(--msk-danger);
+
+  // --- Typographie ---
+  --msk-font-title: 'Outfit', 'Segoe UI', sans-serif;
+  --msk-font-body: 'DM Sans', 'Segoe UI', sans-serif;
+
+  color-scheme: dark;
+}
+
+// Thème clair chaleureux (crème + or), comme les affiches Instagram
+@media (prefers-color-scheme: light) {
+  :root {
+    --msk-bg: #f7f1e3;
+    --msk-bg-2: #fffaf0;
+    --msk-bg-3: #efe6d0;
+    --msk-line: rgba(121, 87, 9, 0.18);
+    --msk-line-soft: rgba(121, 87, 9, 0.1);
+    --msk-text: #241c0c;
+    --msk-text-2: #5c4f36;
+    --msk-text-3: #8a7c5e;
+    --msk-text-on-or: #241c0c;
+    --msk-or-soft: rgba(212, 160, 23, 0.16);
+    --msk-shadow: 0 10px 30px rgba(84, 62, 8, 0.12);
+    color-scheme: light;
+  }
+}
+
+// ============================================================
+// Reset & base
+// ============================================================
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--msk-bg);
+  color: var(--msk-text);
+  font-family: var(--msk-font-body);
+  font-size: 16px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5 {
+  font-family: var(--msk-font-title);
+  line-height: 1.15;
+  margin: 0 0 0.5em;
+  color: var(--msk-text);
+}
+
+p {
+  margin: 0 0 1em;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+button {
+  font-family: inherit;
+}
+
+::selection {
+  background: var(--msk-or);
+  color: var(--msk-text-on-or);
+}
+
+// ============================================================
+// Utilitaires globaux
+// ============================================================
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--msk-font-title);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--msk-or);
+
+  &::before {
+    content: '';
+    width: 26px;
+    height: 2px;
+    background: var(--msk-or);
+  }
+}
+
+.text-or {
+  color: var(--msk-or);
+}
+
+// Motif akan (losanges kente) en décoration de fond
+.pattern-akan {
+  background-image:
+    linear-gradient(45deg, var(--msk-or-soft) 25%, transparent 25%, transparent 75%, var(--msk-or-soft) 75%),
+    linear-gradient(45deg, var(--msk-or-soft) 25%, transparent 25%, transparent 75%, var(--msk-or-soft) 75%);
+  background-size: 48px 48px;
+  background-position: 0 0, 24px 24px;
+}
+
+// ============================================================
+// Scrollbar
+// ============================================================
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--msk-bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--msk-bg-3);
+  border-radius: 6px;
+
+  &:hover {
+    background: var(--msk-or-d);
+  }
+}
