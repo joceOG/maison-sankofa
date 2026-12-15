@@ -13,19 +13,19 @@ const cols = [
     ],
   },
   {
+    title: 'Découvrir',
+    links: [
+      { to: '/galerie', label: 'Galerie' },
+      { to: '/articles', label: 'Articles' },
+      { to: '/evenements', label: 'Événements' },
+    ],
+  },
+  {
     title: 'Nos espaces',
     links: [
       { to: '/ludotheque', label: 'Ludothèque' },
       { to: '/bibliotheque', label: 'Bibliothèque' },
       { to: '/evenements', label: 'Salles d\'animation' },
-    ],
-  },
-  {
-    title: 'Événements',
-    links: [
-      { to: '/evenements', label: 'Causeries littéraires' },
-      { to: '/evenements', label: 'Ateliers culturels' },
-      { to: '/evenements', label: 'Immersions & contes' },
     ],
   },
   {

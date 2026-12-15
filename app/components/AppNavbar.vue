@@ -4,8 +4,9 @@ const route = useRoute()
 
 const links = [
   { to: '/', label: 'Accueil' },
+  { to: '/galerie', label: 'Galerie' },
+  { to: '/articles', label: 'Articles' },
   { to: '/ludotheque', label: 'Ludothèque' },
-  { to: '/bibliotheque', label: 'Bibliothèque' },
   { to: '/evenements', label: 'Événements' },
   { to: '/contact', label: 'Contact' },
 ]
