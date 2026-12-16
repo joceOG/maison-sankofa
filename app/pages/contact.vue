@@ -2,7 +2,7 @@
 useSeoMeta({
   title: 'Contact & Accès',
   description:
-    "Maison Sankofa, Angré 8e tranche, Cocody, Abidjan. Ludothèque, bibliothèque et événements culturels. Appelez le 07 88 61 62 62 ou écrivez-nous.",
+    "Maison Sankofa, Angré 8e tranche, Cocody, Abidjan. Collection de jeux, bibliothèque et actualités culturelles. Appelez le 07 88 61 62 62 ou écrivez-nous.",
 })
 
 const config = useRuntimeConfig()

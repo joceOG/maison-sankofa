@@ -132,3 +132,20 @@ banner({
   sub: 'FORÊT · NATURE · JEUX EN PLEIN AIR',
   file: 'event-banco.svg',
 })
+
+// --- Visuels produits (mini e-commerce) ---
+const product = ({ icon, title, sub, file }) =>
+  visual({ w: 900, h: 900, icon, title, sub, file })
+
+product({ icon: '🔑', title: 'Porte-clé africain en bois', sub: 'SCULPTÉ À LA MAIN', file: 'produit-porte-cle.svg' })
+product({ icon: '👕', title: 'T-shirt Maison Sankofa', sub: 'COTON · SÉRIGRAPHIE OR', file: 'produit-tshirt.svg' })
+product({ icon: '🎲', title: 'Awalé en bois massif', sub: "FAÇONNÉ PAR NOS ARTISANS", file: 'produit-awale.svg' })
+product({ icon: '♟️', title: 'Jeu de dames ivoirien', sub: 'BOIS DEUX TONS', file: 'produit-dames.svg' })
+product({ icon: '🥁', title: 'Tambour parlant miniature', sub: 'CUIR & IROKO', file: 'produit-tambour.svg' })
+product({ icon: '🗿', title: 'Statuette Sankofa', sub: 'BOIS SCULPTÉ · PIÈCE UNIQUE', file: 'produit-statuette.svg' })
+product({ icon: '📿', title: 'Bracelet perles akan', sub: 'PERLES D\'ARGILE', file: 'produit-bracelet.svg' })
+product({ icon: '👜', title: 'Sac en tissu wax', sub: 'COUSU À ABIDJAN', file: 'produit-sac-wax.svg' })
+product({ icon: '🧣', title: 'Écharpe kente', sub: 'TISSAGE TRADITIONNEL', file: 'produit-echarpe.svg' })
+product({ icon: '🧺', title: 'Panier tressé artisanal', sub: 'ALAFIA · RAFIA', file: 'produit-panier.svg' })
+product({ icon: '🖼️', title: 'Cadre adinkra gravé', sub: 'DÉCOR MURAL', file: 'produit-cadre.svg' })
+product({ icon: '☕', title: 'Mug Sankofa', sub: 'CÉRAMIQUE · DEVISE', file: 'produit-mug.svg' })

@@ -1,4 +1,4 @@
-export interface SankofaArticle {
+export interface SankofaPost {
   slug: string
   title: string
   category: 'Patrimoine' | 'Littérature' | 'Culture' | 'Actualité'
@@ -10,7 +10,7 @@ export interface SankofaArticle {
   content: string[] // paragraphes
 }
 
-export const articles: SankofaArticle[] = [
+export const posts: SankofaPost[] = [
   {
     slug: 'sankofa-signification',
     title: 'Sankofa : revenir chercher son héritage pour avancer',
@@ -42,7 +42,7 @@ export const articles: SankofaArticle[] = [
       "Deux rangées de douze alvéoles, quelques graines, deux joueurs assis face à face : l'awalé paraît simple. Il est redoutable.",
       "Chaque coup oblige à compter, anticiper deux ou trois mouvements à l'avance, et respecter le rythme de l'adversaire. Les anciens le disaient déjà : l'awalé apprend l'enfant à réfléchir avant d'agir.",
       "Dans nos salons de jeux, on voit chaque semaine des enfants qui arrivent distraits et repartent concentrés. Le jeu fait son œuvre — sans écran, sans bruit, avec le sourire.",
-      "Venez essayer : notre ludothèque accueille débutants et vieux joueurs, et nos habitués donnent volontiers la leçon.",
+      "Venez essayer : notre collection de jeux accueille débutants et vieux joueurs, et nos habitués donnent volontiers la leçon.",
     ],
   },
   {
@@ -109,12 +109,12 @@ export const articles: SankofaArticle[] = [
     content: [
       "À 7h30, les vélos sont prêts à l'entrée du parc national du Banco. Objectif : traverser la forêt en s'arrêtant autant que nécessaire.",
       "Immersion nature, oiseaux, sentiers humides : le Banco rappelle à quel point la nature ivoirienne est proche de la ville.",
-      "Halte détente au cœur du parcours : awalé et devinettes sur l'herbe, comme une extension de la ludothèque hors des murs.",
+      "Halte détente au cœur du parcours : awalé et devinettes sur l'herbe, comme une extension de notre collection de jeux hors des murs.",
       "Prochaine escapade à venir — pensez à réserver, les places en vélo partent vite !",
     ],
   },
 ]
 
-export const articleCategories = ['Tout', 'Patrimoine', 'Littérature', 'Culture', 'Actualité']
+export const postCategories = ['Tout', 'Patrimoine', 'Littérature', 'Culture', 'Actualité']
 
-export const useArticles = () => articles
+export const usePosts = () => posts

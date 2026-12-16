@@ -2,14 +2,16 @@
 import { games } from '~/data/games'
 import { books } from '~/data/books'
 import { events } from '~/data/events'
+import { products } from '~/data/produits'
 
 useSeoMeta({
   title: 'Accueil',
   description:
-    "Maison Sankofa : centre culturel et ludique à Angré, Abidjan. Jeux traditionnels, bibliothèque ivoirienne et événements culturels. Préserver. Transmettre. Anticiper.",
+    "Maison Sankofa : centre culturel et ludique à Angré, Abidjan. Jeux traditionnels, bibliothèque ivoirienne, boutique d'artisanat et actualités culturelles. Préserver. Transmettre. Anticiper.",
 })
 
 const upcoming = events.filter((e) => !e.past).slice(0, 3)
+const shopPreview = products.filter((p) => p.badge).slice(0, 4)
 
 const parcours = [
   {
@@ -38,11 +40,11 @@ const parcours = [
     <HeroSection />
     <SpacesSection />
 
-    <!-- Aperçu ludothèque -->
+    <!-- Aperçu jeux -->
     <section class="section">
       <div class="container">
         <MskSectionTitle
-          eyebrow="Ludothèque"
+          eyebrow="Collection de jeux"
           title="Le patrimoine ludique ivoirien"
           subtitle="Des jeux façonnés par des artisans ivoiriens, à découvrir pieds nus sur les coussins de la Maison."
         />
@@ -50,13 +52,30 @@ const parcours = [
           <GameCard v-for="game in games.slice(0, 3)" :key="game.id" :game="game" />
         </div>
         <div class="section__more">
-          <MskButton to="/ludotheque" variant="outline">Toute la ludothèque</MskButton>
+          <MskButton to="/jeux" variant="outline">Tous les jeux</MskButton>
+        </div>
+      </div>
+    </section>
+
+    <!-- Aperçu boutique -->
+    <section class="section section--alt">
+      <div class="container">
+        <MskSectionTitle
+          eyebrow="Articles en vente"
+          title="La boutique de la Maison"
+          subtitle="Bois sculpté, wax, kente et jeux d'artisanat : chaque objet soutient nos artisans ivoiriens."
+        />
+        <div class="grid-4">
+          <ProductCard v-for="product in shopPreview" :key="product.id" :product="product" />
+        </div>
+        <div class="section__more">
+          <MskButton to="/articles">Toute la boutique</MskButton>
         </div>
       </div>
     </section>
 
     <!-- Aperçu bibliothèque -->
-    <section class="section section--alt">
+    <section class="section">
       <div class="container">
         <MskSectionTitle
           eyebrow="Bibliothèque"
@@ -72,19 +91,19 @@ const parcours = [
       </div>
     </section>
 
-    <!-- Aperçu événements -->
-    <section class="section">
+    <!-- Aperçu actualité -->
+    <section class="section section--alt">
       <div class="container">
         <MskSectionTitle
-          eyebrow="Agenda culturel"
-          title="Les prochains événements"
+          eyebrow="Actualité"
+          title="Les prochains rendez-vous"
           subtitle="Causeries littéraires, immersions culturelles, escapades : il y a toujours un rendez-vous à la Maison."
         />
         <div class="grid-3">
           <EventCard v-for="event in upcoming" :key="event.id" :event="event" />
         </div>
         <div class="section__more">
-          <MskButton to="/evenements">Voir tout l'agenda</MskButton>
+          <MskButton to="/actualite">Voir toute l'actualité</MskButton>
         </div>
       </div>
     </section>

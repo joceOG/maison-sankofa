@@ -24,8 +24,8 @@ const stats = [
           littéraires et ateliers culturels — un foyer du patrimoine au cœur d'Angré.
         </p>
         <div class="hero__actions">
-          <MskButton to="/evenements" size="lg">Notre agenda culturel</MskButton>
-          <MskButton to="/ludotheque" variant="outline" size="lg">Découvrir la ludothèque</MskButton>
+          <MskButton to="/actualite" size="lg">Notre actualité</MskButton>
+          <MskButton to="/articles" variant="outline" size="lg">La boutique</MskButton>
         </div>
         <div class="hero__stats">
           <MskStat v-for="s in stats" :key="s.label" :value="s.value" :label="s.label" />

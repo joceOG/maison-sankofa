@@ -1,10 +1,10 @@
 <script setup lang="ts">
-import { games, useGames } from '~/data/games'
+import { useGames } from '~/data/games'
 
 useSeoMeta({
-  title: 'Ludothèque',
+  title: 'Jeux',
   description:
-    "Découvrez la ludothèque de la Maison Sankofa : awalé, dames, petits chevaux, jeux d'adresse en bois artisanal et devinettes traditionnelles ivoiriennes.",
+    "Découvrez la collection de jeux de la Maison Sankofa : awalé, dames, petits chevaux, jeux d'adresse en bois artisanal et devinettes traditionnelles ivoiriennes.",
 })
 
 const categories = ['Tous', 'jeu traditionnel', 'jeu de société', 'jeu en bois', 'jeu de réflexion']
@@ -19,7 +19,7 @@ const filtered = computed(() =>
   <div class="page">
     <header class="page__hero pattern-akan">
       <div class="container">
-        <span class="eyebrow">Nos espaces — La ludothèque</span>
+        <span class="eyebrow">Nos espaces — La collection de jeux</span>
         <h1 class="page__title">Jouer, c'est déjà transmettre</h1>
         <p class="page__lead">
           Dans notre salon aux coussins kente et wax, les jeux de nos grands-parents côtoient les
@@ -50,7 +50,7 @@ const filtered = computed(() =>
           v-else
           icon="🎲"
           title="Aucun jeu dans cette catégorie pour l'instant"
-          description="Notre ludothèque s'agrandit chaque mois. Revenez bientôt ou venez découvrir nos autres espaces !"
+          description="Notre collection s'agrandit chaque mois. Revenez bientôt ou venez découvrir nos autres espaces !"
         />
       </div>
     </section>

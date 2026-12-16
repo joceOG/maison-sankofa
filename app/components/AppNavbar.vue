@@ -1,13 +1,14 @@
 <script setup lang="ts">
 const config = useRuntimeConfig()
 const route = useRoute()
+const cart = useCart()
 
 const links = [
   { to: '/', label: 'Accueil' },
   { to: '/galerie', label: 'Galerie' },
   { to: '/articles', label: 'Articles' },
-  { to: '/ludotheque', label: 'Ludothèque' },
-  { to: '/evenements', label: 'Événements' },
+  { to: '/jeux', label: 'Jeux' },
+  { to: '/actualite', label: 'Actualité' },
   { to: '/contact', label: 'Contact' },
 ]
 
@@ -53,7 +54,11 @@ onUnmounted(() => window.removeEventListener('scroll', onScroll))
         >
           <span aria-hidden="true">✆</span> {{ config.public.phone }}
         </a>
-        <nuxt-link to="/evenements" class="nav__cta">Réserver un espace</nuxt-link>
+        <button type="button" class="nav__cart" aria-label="Ouvrir le panier" @click="cart.open()">
+          <span aria-hidden="true">🧺</span>
+          <span v-if="cart.count.value" class="nav__cart-badge">{{ cart.count.value }}</span>
+        </button>
+        <nuxt-link to="/articles" class="nav__cta">La boutique</nuxt-link>
       </div>
 
       <button
@@ -74,6 +79,12 @@ onUnmounted(() => window.removeEventListener('scroll', onScroll))
           {{ link.label }}
         </nuxt-link>
         <a :href="`tel:${config.public.phoneLink}`" class="nav__mobile-phone">✆ {{ config.public.phone }}</a>
+        <div class="nav__mobile-actions">
+          <nuxt-link to="/articles" class="nav__mobile-cta">La boutique</nuxt-link>
+          <button type="button" class="nav__mobile-cart" @click="cart.open(); open = false">
+            Panier <span v-if="cart.count.value" class="nav__cart-badge">{{ cart.count.value }}</span>
+          </button>
+        </div>
       </nav>
     </Transition>
   </header>
@@ -192,6 +203,72 @@ onUnmounted(() => window.removeEventListener('scroll', onScroll))
       filter: brightness(1.06);
       transform: translateY(-1px);
     }
+  }
+
+  &__cart {
+    position: relative;
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    border: 1px solid var(--msk-line);
+    background: var(--msk-bg-2);
+    font-size: 18px;
+    cursor: pointer;
+    transition: border-color var(--msk-t), transform var(--msk-t);
+
+    &:hover {
+      border-color: var(--msk-or);
+      transform: translateY(-1px);
+    }
+  }
+
+  &__cart-badge {
+    position: absolute;
+    top: -6px;
+    right: -6px;
+    min-width: 20px;
+    height: 20px;
+    padding: 0 5px;
+    display: grid;
+    place-items: center;
+    border-radius: 999px;
+    background: var(--msk-terra);
+    color: #fff;
+    font-family: var(--msk-font-title);
+    font-size: 11.5px;
+    font-weight: 700;
+  }
+
+  &__mobile-actions {
+    display: flex;
+    gap: 12px;
+    margin-top: 14px;
+  }
+
+  &__mobile-cta {
+    flex: 1;
+    padding: 14px;
+    border-radius: 999px;
+    text-align: center;
+    background: var(--msk-or);
+    color: var(--msk-text-on-or);
+    font-family: var(--msk-font-title);
+    font-weight: 700;
+  }
+
+  &__mobile-cart {
+    flex: 1;
+    padding: 14px;
+    border-radius: 999px;
+    border: 1px solid var(--msk-or);
+    background: transparent;
+    color: var(--msk-or);
+    font-family: var(--msk-font-title);
+    font-weight: 700;
+    cursor: pointer;
+    position: relative;
   }
 
   &__burger {

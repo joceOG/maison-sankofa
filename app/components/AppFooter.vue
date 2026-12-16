@@ -16,24 +16,16 @@ const cols = [
     title: 'Découvrir',
     links: [
       { to: '/galerie', label: 'Galerie' },
-      { to: '/articles', label: 'Articles' },
-      { to: '/evenements', label: 'Événements' },
-    ],
-  },
-  {
-    title: 'Nos espaces',
-    links: [
-      { to: '/ludotheque', label: 'Ludothèque' },
+      { to: '/actualite', label: 'Actualité' },
       { to: '/bibliotheque', label: 'Bibliothèque' },
-      { to: '/evenements', label: 'Salles d\'animation' },
     ],
   },
   {
-    title: 'Ressources',
+    title: 'Boutique & jeux',
     links: [
-      { to: '/evenements', label: 'Agenda culturel' },
-      { to: '/bibliotheque', label: 'Nos ouvrages' },
-      { to: '/ludotheque', label: 'Nos jeux' },
+      { to: '/articles', label: "Articles en vente" },
+      { to: '/jeux', label: 'Collection de jeux' },
+      { to: '/actualite', label: "L'agenda culturel" },
     ],
   },
 ]

@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { articles } from '~/data/articles'
+import { posts } from '~/data/actualites'
 
 const route = useRoute()
 
-const article = articles.find((a) => a.slug === route.params.slug)
+const article = posts.find((a) => a.slug === route.params.slug)
 
 if (!article) {
   throw createError({ statusCode: 404, statusMessage: 'Article introuvable', fatal: true })
@@ -52,7 +52,7 @@ const suggestions = related.length ? related : articles.filter((a) => a.slug !==
           <nuxt-link
             v-for="s in suggestions"
             :key="s.slug"
-            :to="`/articles/${s.slug}`"
+            :to="`/actualite/${s.slug}`"
             class="suggestion"
           >
             <img :src="s.image" :alt="s.title" loading="lazy" />
