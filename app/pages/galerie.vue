@@ -4,14 +4,18 @@ import { gallery, galleryCategories, type GalleryItem } from '~/data/gallery'
 useSeoMeta({
   title: 'Galerie',
   description:
-    "Galerie de la Maison Sankofa : l'espace de parole, la bibliothèque ivoirienne, les rendez-vous culturels et l'artisanat.",
+    "Galerie de la Maison Sankofa : les livres, les espaces et les jeux — en photos et en images d'artisanat.",
 })
 
-const active = ref('Tout')
+const active = ref<'Livres' | 'Espaces' | 'Jeux' | null>(null)
 
 const filtered = computed(() =>
-  active.value === 'Tout' ? gallery : gallery.filter((g) => g.category === active.value),
+  active.value ? gallery.filter((g) => g.category === active.value) : gallery,
 )
+
+const toggle = (cat: (typeof galleryCategories)[number]) => {
+  active.value = active.value === cat ? null : cat
+}
 
 const selected = ref<GalleryItem | null>(null)
 </script>
@@ -23,8 +27,8 @@ const selected = ref<GalleryItem | null>(null)
         <span class="eyebrow">Galerie</span>
         <h1 class="page__title">La Maison en images</h1>
         <p class="page__lead">
-          Un aperçu de notre univers : fauteuils sankofa sculptés, coussins wax et kente, étagères de
-          livres ivoiriens, causeries littéraires et escapades au Banco.
+          Un aperçu de notre univers, classé en trois onglets : les livres de la bibliothèque,
+          nos espaces de parole, et les jeux d'artisanat ivoirien.
         </p>
       </div>
     </header>
@@ -37,7 +41,7 @@ const selected = ref<GalleryItem | null>(null)
             :key="cat"
             clickable
             :active="active === cat"
-            @click="active = cat"
+            @click="toggle(cat)"
           >
             {{ cat }}
           </MskTag>
