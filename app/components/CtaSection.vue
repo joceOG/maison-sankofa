@@ -11,7 +11,7 @@ const config = useRuntimeConfig()
           <h2 class="cta__title">Venez vivre la culture ivoirienne<br />de l'intérieur</h2>
           <p class="cta__text">
             Que vous soyez une famille, un groupe d'amis, une école ou une entreprise : la Maison
-            Sankofa vous accueille pour des moments de jeu, de lecture et de transmission.
+            Sankofa vous accueille pour des moments de lecture, de parole et de transmission.
           </p>
           <div class="cta__actions">
             <MskButton :href="`tel:${config.public.phoneLink}`" size="lg">✆ Appeler le {{ config.public.phone }}</MskButton>

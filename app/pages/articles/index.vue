@@ -22,7 +22,7 @@ const filtered = computed(() =>
         <h1 class="page__title">La boutique de la Maison</h1>
         <p class="page__lead">
           L'artisanat ivoirien sélectionné par nos soins : bois sculpté, tissus wax et kente,
-          jeux traditionnels et accessoires. Chaque achat soutient nos artisans et nos ateliers
+          accessoires. Chaque achat soutient nos artisans et nos ateliers
           culturels. Ajoutez au panier, commandez sur WhatsApp — simple et humain.
         </p>
       </div>

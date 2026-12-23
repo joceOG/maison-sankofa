@@ -1,4 +1,4 @@
-export type ProductCategory = 'Bois' | 'Textile' | 'Jeux' | 'Accessoires' | 'Décor'
+export type ProductCategory = 'Bois' | 'Textile' | 'Accessoires' | 'Décor'
 
 export interface SankofaProduct {
   id: string
@@ -12,7 +12,7 @@ export interface SankofaProduct {
   badge?: 'Nouveau' | 'Populaire' | 'Édition limitée'
 }
 
-export const productCategories = ['Tout', 'Bois', 'Textile', 'Jeux', 'Accessoires', 'Décor'] as const
+export const productCategories = ['Tout', 'Bois', 'Textile', 'Accessoires', 'Décor'] as const
 
 export const products: SankofaProduct[] = [
   {
@@ -40,7 +40,7 @@ export const products: SankofaProduct[] = [
   {
     id: 'awale-massif',
     name: "Awalé en bois massif",
-    category: 'Jeux',
+    category: 'Bois',
     price: 15000,
     oldPrice: 18000,
     description:
@@ -52,10 +52,10 @@ export const products: SankofaProduct[] = [
   {
     id: 'dames-ivoirien',
     name: "Jeu de dames ivoirien",
-    category: 'Jeux',
+    category: 'Bois',
     price: 10000,
     description:
-      "Plateau de dames deux tons, pions tournés à la main. Se plie pour se transporter — l'espace jeux dans le sac.",
+      "Plateau de dames deux tons, pions tournés à la main. Se plie pour se transporter — l'atelier dans le sac.",
     image: '/images/produit-dames.svg',
     stock: true,
   },
@@ -118,7 +118,7 @@ export const products: SankofaProduct[] = [
     category: 'Accessoires',
     price: 5000,
     description:
-      "Tressage de rafia naturel à l'anselage cuir. Rangez les jeux de la maison — ou le linge — avec style.",
+      "Tressage de rafia naturel à l'anselage cuir. Rangez vos souvenirs — ou le linge — avec style.",
     image: '/images/produit-panier.svg',
     stock: true,
   },

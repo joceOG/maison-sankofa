@@ -25,10 +25,10 @@ npm run build    # build de production
 
 | Route | Contenu |
 |---|---|
-| `/` | Accueil : hero, espaces, aperçus ludothèque/bibliothèque/événements, parcours, CTA |
-| `/ludotheque` | Jeux traditionnels & en bois, filtres par catégorie |
+| `/` | Accueil : hero (espace de parole), espaces, aperçus boutique/bibliothèque/actualité, parcours, CTA |
 | `/bibliotheque` | Ouvrages (BD, histoire, jeunesse…), filtres par catégorie |
-| `/evenements` | Agenda culturel, filtres, modale programme, réservation WhatsApp/téléphone |
+| `/actualite` | Actualité : agenda culturel + journal de la Maison, réservation WhatsApp/téléphone |
+| `/galerie` | Galerie photo, filtres par catégorie, visionneuse |
 | `/contact` | Accès Angré, horaires, formulaire, FAQ |
 
 ## 🧩 Composants UI (`app/components/ui/`)
@@ -37,7 +37,7 @@ Primitives réutilisables avec props/slots : `MskButton`, `MskCard`, `MskBadge`,
 `MskAlert`, `MskDivider`, `MskSectionTitle`, `MskInput`, `MskTextarea`, `MskSelect`,
 `MskAccordion`, `MskTabs`, `MskModal`, `MskTimeline`, `MskStat`, `MskSpinner`, `MskEmptyState`.
 
-Composants métier : `EventCard`, `GameCard`, `BookCard`, `HeroSection`, `SpacesSection`, `CtaSection`,
+Composants métier : `EventCard`, `ProductCard`, `BookCard`, `CartDrawer`, `HeroSection`, `SpacesSection`, `CtaSection`,
 plus `AppNavbar` / `AppFooter`.
 
 ## 🖼️ Images
@@ -50,9 +50,8 @@ Pour utiliser les **vraies photos** de la Maison Sankofa, déposez vos fichiers 
 `app/data/*.ts`, `HeroSection.vue` et `index.vue`) :
 
 - `logo-sankofa` — logo officiel (navbar, footer, hero, favicon)
-- `photo-jeux` — awalé, dames, jeux en bois sur table (hero + ludothèque)
+- `hero-salon` — fauteuils sankofa sculptés + djembé + étagères (hero accueil)
 - `photo-bibliotheque` — étagère de livres (hero + bibliothèque)
-- `photo-salon-jeux` — salon coussins wax (ludothèque)
 - `photo-lecture` — lecture partagée (accueil)
 - `event-causerie`, `event-dioula`, `event-abla-pokou`, `event-matinee`, `event-chez-nous`, `event-banco` — visuels d'événements
 

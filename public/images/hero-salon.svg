@@ -1,0 +1,176 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="720" viewBox="0 0 960 720">
+  <defs>
+    <linearGradient id="mur" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#faf6ef"/>
+      <stop offset="100%" stop-color="#e8e0d2"/>
+    </linearGradient>
+    <linearGradient id="bois" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e8945a"/>
+      <stop offset="55%" stop-color="#cf7538"/>
+      <stop offset="100%" stop-color="#a95a24"/>
+    </linearGradient>
+    <linearGradient id="bois2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#d97f42"/>
+      <stop offset="100%" stop-color="#9c5018"/>
+    </linearGradient>
+    <linearGradient id="djembe" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8a5a2b"/>
+      <stop offset="100%" stop-color="#5d3a17"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Mur / sol -->
+  <rect width="960" height="720" fill="url(#mur)"/>
+  <rect y="560" width="960" height="160" fill="#161310"/>
+
+  <!-- Roue décorative au mur -->
+  <g transform="translate(810 200)">
+    <circle r="85" fill="#241f1a"/>
+    <g stroke="#c9a24b" stroke-width="3" opacity="0.85">
+      <path d="M0 -85 L0 85 M-85 0 L85 0 M-60 -60 L60 60 M-60 60 L60 -60"/>
+    </g>
+    <g fill="#b5481c"><path d="M0 -85 A85 85 0 0 1 60 -60 L0 0 Z" opacity="0.9"/></g>
+    <g fill="#c98a1c"><path d="M60 60 A85 85 0 0 1 0 85 L0 0 Z" opacity="0.9"/></g>
+    <circle r="16" fill="#c9a24b"/>
+  </g>
+
+  <!-- Étagère d'angle avec livres -->
+  <g>
+    <!-- montants -->
+    <rect x="140" y="60" width="14" height="440" fill="#3c2c1c"/>
+    <rect x="560" y="60" width="14" height="440" fill="#3c2c1c"/>
+    <rect x="352" y="60" width="14" height="440" fill="#3c2c1c"/>
+    <!-- rayonnages -->
+    <g fill="#5a4530">
+      <rect x="128" y="96" width="458" height="14"/>
+      <rect x="128" y="196" width="458" height="14"/>
+      <rect x="128" y="296" width="458" height="14"/>
+      <rect x="128" y="396" width="458" height="14"/>
+      <rect x="128" y="486" width="458" height="14"/>
+    </g>
+    <!-- livres étage 1 -->
+    <g>
+      <rect x="150" y="52" width="16" height="44" fill="#e07b39"/>
+      <rect x="170" y="48" width="18" height="48" fill="#2f6db5"/>
+      <rect x="192" y="56" width="14" height="40" fill="#c9a24b"/>
+      <rect x="210" y="50" width="16" height="46" fill="#7a4fb5"/>
+      <rect x="230" y="55" width="18" height="41" fill="#3a8a4f"/>
+      <rect x="252" y="47" width="15" height="49" fill="#d1453b"/>
+      <rect x="271" y="54" width="17" height="42" fill="#eabf4b"/>
+      <rect x="292" y="50" width="15" height="46" fill="#2b8a8a"/>
+      <rect x="392" y="52" width="16" height="44" fill="#d1453b"/>
+      <rect x="412" y="47" width="18" height="49" fill="#3a8a4f"/>
+      <rect x="434" y="55" width="14" height="41" fill="#e07b39"/>
+      <rect x="452" y="50" width="17" height="46" fill="#2f6db5"/>
+      <rect x="473" y="53" width="15" height="43" fill="#c9a24b"/>
+      <rect x="492" y="48" width="17" height="48" fill="#7a4fb5"/>
+      <rect x="513" y="55" width="14" height="41" fill="#eabf4b"/>
+    </g>
+    <!-- livres étage 2 -->
+    <g>
+      <rect x="155" y="150" width="17" height="46" fill="#3a8a4f"/>
+      <rect x="176" y="146" width="15" height="50" fill="#e07b39"/>
+      <rect x="195" y="152" width="18" height="44" fill="#d1453b"/>
+      <rect x="217" y="148" width="15" height="48" fill="#c9a24b"/>
+      <rect x="236" y="153" width="17" height="43" fill="#2f6db5"/>
+      <rect x="420" y="150" width="16" height="46" fill="#7a4fb5"/>
+      <rect x="440" y="147" width="18" height="49" fill="#eabf4b"/>
+      <rect x="462" y="152" width="15" height="44" fill="#2b8a8a"/>
+      <rect x="481" y="149" width="17" height="47" fill="#e07b39"/>
+      <rect x="502" y="153" width="14" height="43" fill="#3a8a4f"/>
+    </g>
+    <!-- livres étage 3 -->
+    <g>
+      <rect x="150" y="250" width="16" height="46" fill="#c9a24b"/>
+      <rect x="170" y="246" width="17" height="50" fill="#d1453b"/>
+      <rect x="191" y="252" width="15" height="44" fill="#2f6db5"/>
+      <rect x="210" y="248" width="18" height="48" fill="#e07b39"/>
+      <rect x="232" y="253" width="14" height="43" fill="#3a8a4f"/>
+      <rect x="250" y="249" width="16" height="47" fill="#eabf4b"/>
+      <rect x="400" y="250" width="17" height="46" fill="#2b8a8a"/>
+      <rect x="421" y="246" width="15" height="50" fill="#7a4fb5"/>
+      <rect x="440" y="251" width="18" height="45" fill="#e07b39"/>
+      <rect x="462" y="247" width="16" height="49" fill="#c9a24b"/>
+      <rect x="482" y="252" width="14" height="44" fill="#d1453b"/>
+      <rect x="500" y="248" width="17" height="48" fill="#3a8a4f"/>
+    </g>
+    <!-- livres étage 4 -->
+    <g>
+      <rect x="155" y="350" width="16" height="46" fill="#e07b39"/>
+      <rect x="175" y="346" width="18" height="50" fill="#2f6db5"/>
+      <rect x="197" y="352" width="14" height="44" fill="#c9a24b"/>
+      <rect x="215" y="348" width="16" height="48" fill="#3a8a4f"/>
+      <rect x="235" y="353" width="17" height="43" fill="#7a4fb5"/>
+      <rect x="256" y="349" width="15" height="47" fill="#d1453b"/>
+      <rect x="420" y="350" width="16" height="46" fill="#eabf4b"/>
+      <rect x="440" y="347" width="18" height="49" fill="#e07b39"/>
+      <rect x="462" y="352" width="14" height="44" fill="#2f6db5"/>
+      <rect x="480" y="348" width="17" height="48" fill="#3a8a4f"/>
+      <rect x="501" y="352" width="15" height="44" fill="#d1453b"/>
+    </g>
+  </g>
+
+  <!-- Rideau blanc à gauche -->
+  <path d="M0 0 L120 0 Q100 180 118 360 Q132 520 96 660 Q60 690 0 690 Z" fill="#f6f2ea" opacity="0.95"/>
+  <path d="M0 0 L54 0 Q46 220 58 430 Q66 560 40 680 L0 680 Z" fill="#ffffff" opacity="0.85"/>
+
+  <!-- Fauteuil sankofa (face arrière, à gauche) -->
+  <g transform="translate(300 430) scale(1.02)">
+    <!-- dossier rond sculpté -->
+    <rect x="-18" y="-10" width="36" height="130" rx="16" fill="url(#bois2)"/>
+    <!-- tête de fauteuil -->
+    <ellipse cx="0" cy="0" rx="52" ry="58" fill="url(#bois)"/>
+    <ellipse cx="0" cy="2" rx="34" ry="40" fill="#c46a2c"/>
+    <!-- motif sankofa gravé -->
+    <g fill="#8a4413" opacity="0.8">
+      <circle cx="-6" cy="-14" r="5"/>
+      <path d="M-6 -9 Q-4 6 6 10 Q16 12 18 4"/>
+      <path d="M18 4 Q14 10 6 8"/>
+    </g>
+    <!-- pieds X -->
+    <path d="M-30 128 L30 190 M30 128 L-30 190" stroke="url(#bois2)" stroke-width="16" stroke-linecap="round"/>
+    <rect x="-34" y="184" width="68" height="12" rx="5" fill="#8a4413"/>
+  </g>
+
+  <!-- Djembé au centre -->
+  <g transform="translate(452 470)">
+    <path d="M-38 0 Q-30 90 -14 128 L14 128 Q30 90 38 0 Z" fill="url(#djembe)"/>
+    <ellipse cx="0" cy="0" rx="42" ry="14" fill="#e8d5b5"/>
+    <ellipse cx="0" cy="-2" rx="34" ry="10" fill="#d4bd94"/>
+    <path d="M-40 10 Q0 22 40 10" stroke="#3a2510" stroke-width="4" fill="none"/>
+    <path d="M-34 44 Q0 54 34 44" stroke="#c9a24b" stroke-width="3" fill="none" opacity="0.7"/>
+  </g>
+
+  <!-- Fauteuil sankofa de trois-quarts (droite) -->
+  <g transform="translate(600 445)">
+    <ellipse cx="0" cy="10" rx="50" ry="56" fill="url(#bois2)"/>
+    <ellipse cx="0" cy="12" rx="32" ry="38" fill="#b05f22"/>
+    <g fill="#8a4413" opacity="0.75">
+      <circle cx="-5" cy="-8" r="5"/>
+      <path d="M-5 -3 Q-3 10 7 14 Q15 15 17 8"/>
+    </g>
+    <rect x="44" y="20" width="30" height="112" rx="12" fill="url(#bois)" transform="rotate(-8 44 20)"/>
+    <path d="M-20 126 L52 178 M52 122 L-16 176" stroke="url(#bois2)" stroke-width="15" stroke-linecap="round"/>
+  </g>
+
+  <!-- Fauteuil bas incliné (premier plan gauche) -->
+  <g transform="translate(160 500) rotate(-14)">
+    <path d="M-14 0 Q-34 60 -20 96 Q0 116 34 104 L60 96 Q80 60 58 16 Q40 -12 -14 0 Z" fill="url(#bois)"/>
+    <path d="M-8 6 Q-22 54 -10 84 Q6 98 30 88" stroke="#8a4413" stroke-width="5" fill="none" opacity="0.6"/>
+  </g>
+  <g transform="translate(60 560)">
+    <path d="M-20 0 Q-40 70 -18 110 Q10 128 48 112 L70 100 Q92 62 68 18 Q48 -16 -20 0 Z" fill="url(#bois2)"/>
+  </g>
+
+  <!-- Panier tressé -->
+  <g transform="translate(760 520)">
+    <path d="M-36 -8 L36 -8 L28 42 Q0 52 -28 42 Z" fill="#b98a3c"/>
+    <path d="M-34 4 L34 4 M-32 16 L32 16 M-30 28 L30 28" stroke="#8a6222" stroke-width="3" fill="none"/>
+    <path d="M-20 -8 Q0 -26 20 -8" stroke="#8a6222" stroke-width="4" fill="none"/>
+  </g>
+
+  <!-- Ombres au sol -->
+  <ellipse cx="330" cy="622" rx="90" ry="12" fill="#000" opacity="0.35"/>
+  <ellipse cx="600" cy="626" rx="86" ry="12" fill="#000" opacity="0.35"/>
+  <ellipse cx="452" cy="604" rx="52" ry="9" fill="#000" opacity="0.3"/>
+</svg>

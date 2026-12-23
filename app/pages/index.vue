@@ -1,5 +1,4 @@
 <script setup lang="ts">
-import { games } from '~/data/games'
 import { books } from '~/data/books'
 import { events } from '~/data/events'
 import { products } from '~/data/produits'
@@ -7,7 +6,7 @@ import { products } from '~/data/produits'
 useSeoMeta({
   title: 'Accueil',
   description:
-    "Maison Sankofa : centre culturel et ludique à Angré, Abidjan. Jeux traditionnels, bibliothèque ivoirienne, boutique d'artisanat et actualités culturelles. Préserver. Transmettre. Anticiper.",
+    "Maison Sankofa, un espace culturel à Cocody (Abidjan) où l'on vient parler d'art, de notre culture et de la société, en se reconnectant à nos racines.",
 })
 
 const upcoming = events.filter((e) => !e.past).slice(0, 3)
@@ -17,13 +16,13 @@ const parcours = [
   {
     title: "On welcome — vous entrez chez nous",
     description:
-      "Poussez la porte d'Angré 8e tranche : coussins wax, tapis noir, bois brut. On vous fait visiter la ludothèque et la bibliothèque.",
+      "Poussez la porte à Angré, Cocody : coussins wax, fauteuils sankofa sculptés, étagères de livres. On vous fait visiter l'espace de parole et la bibliothèque.",
     time: 'Étape 1',
   },
   {
     title: 'On choisit son voyage',
     description:
-      "Une partie d'awalé, un album jeunesse lu à voix haute, une causerie littéraire ou une immersion dans une langue ivoirienne : à vous de composer.",
+      "Un album jeunesse lu à voix haute, une causerie littéraire ou une immersion dans une langue ivoirienne : à vous de composer votre moment.",
     time: 'Étape 2',
   },
   {
@@ -40,30 +39,13 @@ const parcours = [
     <HeroSection />
     <SpacesSection />
 
-    <!-- Aperçu jeux -->
-    <section class="section">
-      <div class="container">
-        <MskSectionTitle
-          eyebrow="Collection de jeux"
-          title="Le patrimoine ludique ivoirien"
-          subtitle="Des jeux façonnés par des artisans ivoiriens, à découvrir pieds nus sur les coussins de la Maison."
-        />
-        <div class="grid-3">
-          <GameCard v-for="game in games.slice(0, 3)" :key="game.id" :game="game" />
-        </div>
-        <div class="section__more">
-          <MskButton to="/jeux" variant="outline">Tous les jeux</MskButton>
-        </div>
-      </div>
-    </section>
-
     <!-- Aperçu boutique -->
-    <section class="section section--alt">
+    <section class="section">
       <div class="container">
         <MskSectionTitle
           eyebrow="Articles en vente"
           title="La boutique de la Maison"
-          subtitle="Bois sculpté, wax, kente et jeux d'artisanat : chaque objet soutient nos artisans ivoiriens."
+          subtitle="Bois sculpté, wax, kente et artisanat : chaque objet soutient nos artisans ivoiriens."
         />
         <div class="grid-4">
           <ProductCard v-for="product in shopPreview" :key="product.id" :product="product" />
@@ -109,7 +91,7 @@ const parcours = [
     </section>
 
     <!-- Parcours -->
-    <section class="section section--alt">
+    <section class="section">
       <div class="container parcours">
         <div>
           <MskSectionTitle

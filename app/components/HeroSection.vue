@@ -1,9 +1,9 @@
 <script setup lang="ts">
 const stats = [
   { value: '200+', label: "Livres sur l'histoire ivoirienne" },
-  { value: '30+', label: 'Jeux traditionnels & modernes' },
-  { value: '12+', label: 'Événements culturels par an' },
-  { value: '3', label: 'Espaces de transmission' },
+  { value: '12+', label: 'Rendez-vous culturels par an' },
+  { value: '10+', label: "Objets d'art ivoirien en vente" },
+  { value: '3', label: 'Racines · Culture · Société' },
 ]
 </script>
 
@@ -14,14 +14,14 @@ const stats = [
 
     <div class="container hero__inner">
       <div class="hero__content">
-        <span class="eyebrow">Maison Sankofa — Angré, Abidjan</span>
+        <span class="eyebrow">Maison Sankofa — Cocody, Abidjan</span>
         <h1 class="hero__title">
-          Préserver. Transmettre. <span class="text-or">Anticiper.</span>
+          Un espace de parole.<br /><span class="text-or">Un retour aux racines.</span>
         </h1>
         <p class="hero__subtitle">
-          « Sankofa » : transmettre hier, inventer demain. Et si on voyageait ensemble à travers
-          les trésors de la Côte d'Ivoire ? Jeux traditionnels, bibliothèque, causeries
-          littéraires et ateliers culturels — un foyer du patrimoine au cœur d'Angré.
+          Maison Sankofa est un espace culturel situé à Cocody, où l'on vient parler d'art, de
+          notre culture et de la société, en se reconnectant à nos racines. Lire, écouter,
+          échanger — autour de l'arbre à palabres.
         </p>
         <div class="hero__actions">
           <MskButton to="/actualite" size="lg">Notre actualité</MskButton>
@@ -34,9 +34,9 @@ const stats = [
 
       <div class="hero__media">
         <div class="hero__frame">
-          <img src="/images/photo-jeux.svg" alt="Jeux traditionnels ivoiriens de la Maison Sankofa : awalé, dames, ludo" />
+          <img src="/images/hero-salon.svg" alt="L'espace de parole de la Maison Sankofa : fauteuils sankofa sculptés, djembé et bibliothèque ivoirienne" />
           <div class="hero__frame-badge">
-            <MskBadge tone="or">Espace jeux — maison Sankofa</MskBadge>
+            <MskBadge tone="or">L'espace de parole — Maison Sankofa</MskBadge>
           </div>
         </div>
         <div class="hero__frame hero__frame--secondary">

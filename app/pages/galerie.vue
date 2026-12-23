@@ -4,7 +4,7 @@ import { gallery, galleryCategories, type GalleryItem } from '~/data/gallery'
 useSeoMeta({
   title: 'Galerie',
   description:
-    "Galerie photo de la Maison Sankofa : le salon de jeux, la bibliothèque ivoirienne, les événements culturels et l'artisanat ivoirien.",
+    "Galerie de la Maison Sankofa : l'espace de parole, la bibliothèque ivoirienne, les rendez-vous culturels et l'artisanat.",
 })
 
 const active = ref('Tout')
@@ -23,7 +23,7 @@ const selected = ref<GalleryItem | null>(null)
         <span class="eyebrow">Galerie</span>
         <h1 class="page__title">La Maison en images</h1>
         <p class="page__lead">
-          Un aperçu de notre univers : coussins wax et kente, jeux en bois massif, étagères de
+          Un aperçu de notre univers : fauteuils sankofa sculptés, coussins wax et kente, étagères de
           livres ivoiriens, causeries littéraires et escapades au Banco.
         </p>
       </div>

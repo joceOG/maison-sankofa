@@ -21,11 +21,11 @@ const cols = [
     ],
   },
   {
-    title: 'Boutique & jeux',
+    title: 'Boutique',
     links: [
-      { to: '/articles', label: "Articles en vente" },
-      { to: '/jeux', label: 'Collection de jeux' },
+      { to: '/articles', label: "Objets d'art en vente" },
       { to: '/actualite', label: "L'agenda culturel" },
+      { to: '/galerie', label: 'La galerie' },
     ],
   },
 ]
@@ -39,8 +39,8 @@ const cols = [
           <img src="/images/logo-sankofa.svg" alt="Logo Maison Sankofa" class="footer__logo" />
           <h3 class="footer__name">Maison <span class="text-or">Sankofa</span></h3>
           <p class="footer__baseline">
-            « Sankofa » : transmettre hier, inventer demain. Rejoignez le voyage à travers les
-            trésors de la Côte d'Ivoire — jeux, livres, histoires et cultures.
+            Un espace culturel à Cocody où l'on vient parler d'art, de notre culture et de la
+            société, en se reconnectant à nos racines.
           </p>
           <div class="footer__socials">
             <a

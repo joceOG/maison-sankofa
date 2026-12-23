@@ -1,27 +1,19 @@
 export interface GalleryItem {
   id: string
   title: string
-  category: 'Espaces' | 'Jeux' | 'Lecture' | 'Événements' | 'Artisanat'
+  category: 'Espaces' | 'Lecture' | 'Événements' | 'Artisanat'
   description: string
   image: string
 }
 
 export const gallery: GalleryItem[] = [
   {
-    id: 'salon-jeux',
-    title: 'Le salon de jeux',
+    id: 'espace-parole',
+    title: "L'espace de parole",
     category: 'Espaces',
     description:
-      "Coussins kente et wax, tapis noir, table basse en bois brut : le cœur battant de la Maison, où l'on joue pieds nus.",
-    image: '/images/photo-salon-jeux.svg',
-  },
-  {
-    id: 'jeux-bois',
-    title: 'Jeux traditionnels en bois',
-    category: 'Jeux',
-    description:
-      "Awalé, dames, petits chevaux : tout le patrimoine ludique ivoirien façonné par des artisans d'Abidjan.",
-    image: '/images/photo-jeux.svg',
+      "Fauteuils sankofa sculptés, djembé et coussins kente : le cœur de la Maison, où l'on parle d'art, de culture et de société.",
+    image: '/images/hero-salon.svg',
   },
   {
     id: 'bibliotheque',
@@ -89,6 +81,6 @@ export const gallery: GalleryItem[] = [
   },
 ]
 
-export const galleryCategories = ['Tout', 'Espaces', 'Jeux', 'Lecture', 'Événements', 'Artisanat']
+export const galleryCategories = ['Tout', 'Espaces', 'Lecture', 'Événements', 'Artisanat']
 
 export const useGallery = () => gallery

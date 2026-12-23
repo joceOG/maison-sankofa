@@ -20,14 +20,14 @@ export default defineNuxtConfig({
         {
           name: 'description',
           content:
-            "Maison Sankofa, centre culturel et ludique à Abidjan (Cocody Angré) : ludothèque de jeux traditionnels, bibliothèque ivoirienne, ateliers et événements culturels. Préserver. Transmettre. Anticiper.",
+            "Maison Sankofa, un espace culturel à Cocody (Abidjan) où l'on vient parler d'art, de notre culture et de la société, en se reconnectant à nos racines : bibliothèque ivoirienne, causeries littéraires, boutique d'artisanat.",
         },
         { name: 'theme-color', content: '#12100c' },
         { property: 'og:title', content: 'Maison Sankofa — Centre culturel & ludique à Abidjan' },
         {
           property: 'og:description',
           content:
-            'Voyagez ensemble à travers les trésors de la Côte d\'Ivoire : jeux traditionnels, livres, causeries littéraires et ateliers culturels.',
+            "Un espace culturel à Cocody où l'on vient parler d'art, de culture et de société, en se reconnectant à nos racines.",
         },
         { property: 'og:type', content: 'website' },
         { property: 'og:image', content: '/images/logo-sankofa.svg' },

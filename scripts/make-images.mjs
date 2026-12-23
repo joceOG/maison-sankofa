@@ -70,29 +70,13 @@ const banner = ({ w = 1200, h = 675, icon, title, sub, file }) =>
   visual({ w, h, icon, title, sub, file })
 
 // --- Visuels d'ambiance (photos attendues) ---
-visual({
-  icon: '🎲',
-  title: 'La ludothèque en bois massif',
-  sub: 'AWALÉ · DAMES · PETITS CHEVAUX',
-  file: 'photo-jeux.svg',
-})
+// NB : hero-salon.svg (fauteuils sankofa + djembé) et photo-lecture.svg
+// sont dessinés à la main dans public/images/ — ce script ne les écrase pas.
 visual({
   icon: '📚',
   title: "La bibliothèque ivoirienne",
   sub: 'AYA DE YOPOUGON · HISTOIRE · CONTES',
   file: 'photo-bibliotheque.svg',
-})
-visual({
-  icon: '🧎',
-  title: "Le salon de jeux & coussins wax",
-  sub: 'UN FOYER DU PATRIMOINE À ANGRÉ',
-  file: 'photo-salon-jeux.svg',
-})
-visual({
-  icon: '📖',
-  title: 'Lecture & transmission',
-  sub: 'DES HISTOIRES QUI PARLENT DE NOUS',
-  file: 'photo-lecture.svg',
 })
 
 // --- Visuels d'événements (format bannière 16:9) ---

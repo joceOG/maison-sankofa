@@ -20,29 +20,12 @@ export const posts: SankofaPost[] = [
     readingTime: '4 min',
     excerpt:
       "Pourquoi « Sankofa » ? Retour sur le symbole adinkra de l'oiseau qui se retourne, et sur ce qu'il dit de notre rapport au patrimoine ivoirien.",
-    image: '/images/photo-salon-jeux.svg',
+    image: '/images/hero-salon.svg',
     content: [
       "Dans la culture akan, le Sankofa est représenté par un oiseau dont le corps regarde devant lui tandis que la tête se retourne vers un œuf porté sur son dos. L'œuf, c'est l'héritage : ce que nos aînés ont semé et qu'il ne faut pas abandonner derrière soi.",
       "Littéralement, Sankofa signifie « revenir et le prendre » : si tu oublies ce qui t'a construit, reviens le chercher. Ce n'est pas une nostalgie du passé — c'est une méthode pour bâtir l'avenir.",
-      "C'est cet équilibre que la Maison Sankofa cultive à Angré : l'awalé qui enseigne le calcul et la patience, le livre qui relie l'enfant à son terroir, la langue qui ouvre une porte sur toute une culture.",
+      "C'est cet équilibre que la Maison Sankofa cultive à Cocody : l'art qui fait réfléchir, le livre qui relie l'enfant à son terroir, la langue qui ouvre une porte sur toute une culture.",
       "Préserver. Transmettre. Anticiper. Trois verbes qui résument la devise de la Maison : garder vivant l'héritage, le passer aux plus jeunes, et l'utiliser pour inventer demain.",
-    ],
-  },
-  {
-    slug: 'awale-ecole-calcul',
-    title: "L'awalé, une école du calcul et de la patience",
-    category: 'Culture',
-    date: '2026-11-18',
-    dateLabel: '18 novembre 2025',
-    readingTime: '5 min',
-    excerpt:
-      "Plus qu'un jeu de société : comment l'awalé transmet la logique, l'anticipation et le respect à ceux qui y jouent.",
-    image: '/images/photo-jeux.svg',
-    content: [
-      "Deux rangées de douze alvéoles, quelques graines, deux joueurs assis face à face : l'awalé paraît simple. Il est redoutable.",
-      "Chaque coup oblige à compter, anticiper deux ou trois mouvements à l'avance, et respecter le rythme de l'adversaire. Les anciens le disaient déjà : l'awalé apprend l'enfant à réfléchir avant d'agir.",
-      "Dans nos salons de jeux, on voit chaque semaine des enfants qui arrivent distraits et repartent concentrés. Le jeu fait son œuvre — sans écran, sans bruit, avec le sourire.",
-      "Venez essayer : notre collection de jeux accueille débutants et vieux joueurs, et nos habitués donnent volontiers la leçon.",
     ],
   },
   {
@@ -104,12 +87,12 @@ export const posts: SankofaPost[] = [
     dateLabel: '20 décembre 2025',
     readingTime: '3 min',
     excerpt:
-      "Une matinée de vélo sous la canopée, une halte détente et une partie d'awalé en plein air : récit de l'escapade.",
+      "Une matinée de vélo sous la canopée, une halte détente et des devinettes en plein air : récit de l'escapade.",
     image: '/images/event-banco.svg',
     content: [
       "À 7h30, les vélos sont prêts à l'entrée du parc national du Banco. Objectif : traverser la forêt en s'arrêtant autant que nécessaire.",
       "Immersion nature, oiseaux, sentiers humides : le Banco rappelle à quel point la nature ivoirienne est proche de la ville.",
-      "Halte détente au cœur du parcours : awalé et devinettes sur l'herbe, comme une extension de notre collection de jeux hors des murs.",
+      "Halte détente au cœur du parcours : lectures et devinettes sous la canopée, comme une extension de la Maison hors des murs.",
       "Prochaine escapade à venir — pensez à réserver, les places en vélo partent vite !",
     ],
   },

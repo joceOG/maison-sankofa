@@ -2,7 +2,7 @@
 useSeoMeta({
   title: 'Contact & Accès',
   description:
-    "Maison Sankofa, Angré 8e tranche, Cocody, Abidjan. Collection de jeux, bibliothèque et actualités culturelles. Appelez le 07 88 61 62 62 ou écrivez-nous.",
+    "Maison Sankofa, Angré 8e tranche, Cocody, Abidjan. Espace culturel : art, bibliothèque, actualités et boutique. Appelez le 07 88 61 62 62 ou écrivez-nous.",
 })
 
 const config = useRuntimeConfig()
@@ -19,7 +19,7 @@ const error = ref('')
 
 const subjectOptions = [
   { value: 'evenement', label: "Inscription à un événement" },
-  { value: 'ludotheque', label: 'Visite de la ludothèque / bibliothèque' },
+  { value: 'visite', label: 'Visite de la Maison / bibliothèque' },
   { value: 'groupe', label: 'Groupe, école ou entreprise' },
   { value: 'autre', label: 'Autre demande' },
 ]
@@ -52,12 +52,12 @@ const faq = [
   {
     title: 'Accueillez-vous les écoles et les groupes ?',
     content:
-      "Avec plaisir ! Classes vertes, groupes scolaires, sorties d'entreprise ou anniversaires enfants : nous montons un programme sur mesure (jeux, lecture, contes).",
+      "Avec plaisir ! Classes vertes, groupes scolaires, sorties d'entreprise ou anniversaires enfants : nous montons un programme sur mesure (lecture, contes, causeries).",
   },
   {
     title: 'Peut-on organiser un anniversaire ou une privatisation ?',
     content:
-      "Oui : notre salon de jeux se privatise le week-end. Formule anniversaire avec animation jeux traditionnels et lecture de contes sur demande.",
+      "Oui : notre espace de parole se privatise le week-end. Formule anniversaire avec animation culturelle et lecture de contes sur demande.",
   },
 ]
 </script>

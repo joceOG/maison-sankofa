@@ -1,12 +1,6 @@
 <script setup lang="ts">
 const spaces = [
   {
-    to: '/jeux',
-    icon: '🎲',
-    title: 'Jeux',
-    text: "Awalé, dames, petits chevaux, jeux d'adresse en bois : le patrimoine ludique ivoirien réuni dans un salon aux coussins kente et wax.",
-  },
-  {
     to: '/bibliotheque',
     icon: '📚',
     title: 'Bibliothèque',
@@ -22,7 +16,7 @@ const spaces = [
     to: '/articles',
     icon: '🧺',
     title: 'Boutique',
-    text: "Objets d'art en vente : porte-clés africains en bois, T-shirts, statuettes, tissus wax et jeux d'artisanat. Commande simple par WhatsApp.",
+    text: "Objets d'art en vente : porte-clés africains en bois, T-shirts, statuettes, tissus wax et pièces d'artisanat. Commande simple par WhatsApp.",
   },
 ]
 </script>
@@ -32,8 +26,8 @@ const spaces = [
     <div class="container">
       <MskSectionTitle
         eyebrow="Nos espaces"
-        title="Trois portes vers notre héritage"
-        subtitle="La Maison Sankofa est un foyer du patrimoine ivoirien : on y joue, on y lit, on y raconte — et surtout, on y transmet."
+        title="Trois portes vers nos racines"
+        subtitle="La Maison Sankofa est un espace culturel à Cocody : on y lit, on y écoute, on y parle d'art et de société — et surtout, on y transmet."
       />
 
       <div class="spaces__grid spaces__grid--4">
@@ -57,7 +51,7 @@ const spaces = [
 .spaces {
   &__grid {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(3, 1fr);
     gap: 22px;
   }
 

@@ -51,7 +51,7 @@ export const events: SankofaEvent[] = [
     price: 5000,
     priceLabel: '5 000 FCFA',
     excerpt:
-      "Parler une langue, c'est ouvrir une porte sur toute une culture. Aneleli d'Apprentissage, jeux linguistiques, activités culturelles.",
+      "Parler une langue, c'est ouvrir une porte sur toute une culture. Aneleli d'apprentissage, devinettes et activités culturelles.",
     program: [
       'Aneleli d\'apprentissage de la langue dioula',
       'Devinettes et comptes dioulas',
@@ -141,7 +141,7 @@ export const events: SankofaEvent[] = [
       'Parcours en forêt du Banco à vélo',
       'Immersion nature',
       'Halte détente au cœur du Banco',
-      'Partie de jeux traditionnels en plein air',
+      'Lecture de contes en plein air',
     ],
     image: '/images/event-banco.svg',
   },
