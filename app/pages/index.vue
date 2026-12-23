@@ -16,7 +16,7 @@ const parcours = [
   {
     title: "On welcome — vous entrez chez nous",
     description:
-      "Poussez la porte à Angré, Cocody : coussins wax, fauteuils sankofa sculptés, étagères de livres. On vous fait visiter l'espace de parole et la bibliothèque.",
+      "Poussez la porte à Cocody, près de l'INSAAC : coussins wax, fauteuils sankofa sculptés, étagères de livres. On vous fait visiter l'espace de parole et la bibliothèque.",
     time: 'Étape 1',
   },
   {

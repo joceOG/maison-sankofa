@@ -42,6 +42,14 @@ const cols = [
             Un espace culturel à Cocody où l'on vient parler d'art, de notre culture et de la
             société, en se reconnectant à nos racines.
           </p>
+          <a
+            :href="config.public.mapsDirections"
+            target="_blank"
+            rel="noopener"
+            class="footer__address"
+          >
+            <span aria-hidden="true">📍</span> {{ config.public.address }}
+          </a>
           <div class="footer__socials">
             <a
               :href="config.public.instagram"
@@ -86,7 +94,7 @@ const cols = [
       </div>
 
       <div class="footer__bottom">
-        <p>© {{ year }} Maison Sankofa CI — Angré 8e tranche, Cocody, Abidjan · Préserver · Transmettre · Anticiper</p>
+        <p>© {{ year }} Maison Sankofa CI — {{ config.public.address }} · Préserver · Transmettre · Anticiper</p>
       </div>
     </div>
   </footer>
@@ -121,6 +129,25 @@ const cols = [
   &__baseline {
     font-size: 14px;
     color: var(--msk-text-2);
+  }
+
+  &__address {
+    display: inline-flex;
+    align-items: flex-start;
+    gap: 8px;
+    margin-top: 14px;
+    font-size: 13.5px;
+    color: var(--msk-text-3);
+    transition: color var(--msk-t);
+
+    span {
+      color: var(--msk-or);
+      flex-shrink: 0;
+    }
+
+    &:hover {
+      color: var(--msk-or);
+    }
   }
 
   &__socials {

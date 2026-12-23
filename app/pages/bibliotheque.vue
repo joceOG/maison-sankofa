@@ -4,7 +4,7 @@ import { books, useBooks } from '~/data/books'
 useSeoMeta({
   title: 'Bibliothèque',
   description:
-    "La bibliothèque de la Maison Sankofa : Aya de Yopougon, Akissi, l'histoire de la Côte d'Ivoire, albums jeunesse et contes. Plus de 200 ouvrages à Angré, Abidjan.",
+    "La bibliothèque de la Maison Sankofa : Aya de Yopougon, Akissi, l'histoire de la Côte d'Ivoire, albums jeunesse et contes. Plus de 200 ouvrages à Cocody, Abidjan.",
 })
 
 const categories = ['Tous', 'BD', 'Histoire', 'Jeunesse', 'Roman', 'Conte']

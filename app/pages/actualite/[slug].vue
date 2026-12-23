@@ -39,7 +39,7 @@ const suggestions = related.length ? related : articles.filter((a) => a.slug !==
         <p v-for="(parag, i) in article.content" :key="i" class="post__parag">{{ parag }}</p>
         <MskDivider ornament class="post__divider" />
         <p class="post__sign">
-          <strong>✦ Maison Sankofa</strong> — Angré 8e tranche, Cocody, Abidjan ·
+          <strong>✦ Maison Sankofa</strong> — 166 Logements (Cité des Arts), près de l'INSAAC, Cocody, Abidjan ·
           Préserver · Transmettre · Anticiper
         </p>
       </div>

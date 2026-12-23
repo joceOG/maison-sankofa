@@ -25,7 +25,7 @@ export const events: SankofaEvent[] = [
     date: '2026-01-04',
     dateLabel: 'Dimanche 01 Déc. 2025',
     time: '14h00 — 17h00',
-    place: 'Maison Sankofa, Angré 8e tranche, Abidjan',
+    place: 'Maison Sankofa — 166 Logements (Cité des Arts), Cocody, Abidjan',
     price: 0,
     priceLabel: 'Entrée libre',
     excerpt:
@@ -47,7 +47,7 @@ export const events: SankofaEvent[] = [
     date: '2026-02-21',
     dateLabel: 'Samedi 17 Oct. 2025',
     time: '15h00 — 17h00',
-    place: 'Maison Sankofa, Angré 8e tranche, Abidjan',
+    place: 'Maison Sankofa — 166 Logements (Cité des Arts), Cocody, Abidjan',
     price: 5000,
     priceLabel: '5 000 FCFA',
     excerpt:
@@ -69,7 +69,7 @@ export const events: SankofaEvent[] = [
     date: '2026-03-14',
     dateLabel: 'Samedi 10 Oct. 2025',
     time: '14h00 — 17h00',
-    place: 'Maison Sankofa, Angré 8e tranche, Abidjan',
+    place: 'Maison Sankofa — 166 Logements (Cité des Arts), Cocody, Abidjan',
     price: 10000,
     priceLabel: '10 000 FCFA — Couple : 20 000 FCFA',
     excerpt:
@@ -90,7 +90,7 @@ export const events: SankofaEvent[] = [
     date: '2026-04-04',
     dateLabel: 'Samedi 03 Oct. 2025',
     time: '10h00 — 12h00',
-    place: 'Maison Sankofa, Angré 8e tranche, Abidjan',
+    place: 'Maison Sankofa — 166 Logements (Cité des Arts), Cocody, Abidjan',
     price: 7500,
     priceLabel: 'Enfants : 7 500 FCFA · Adultes : 10 000 FCFA',
     excerpt:
@@ -111,7 +111,7 @@ export const events: SankofaEvent[] = [
     date: '2026-12-26',
     dateLabel: 'Du 26 au 30 Déc. 2025',
     time: '18h30 — 23h30',
-    place: 'Maison Sankofa, Angré 8e tranche, Abidjan',
+    place: 'Maison Sankofa — 166 Logements (Cité des Arts), Cocody, Abidjan',
     price: 25000,
     priceLabel: 'Tarif hebdo : 25 000 FCFA · Par jour : 5 000 FCFA',
     excerpt:

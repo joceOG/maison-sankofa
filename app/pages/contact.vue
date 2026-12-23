@@ -2,7 +2,7 @@
 useSeoMeta({
   title: 'Contact & Accès',
   description:
-    "Maison Sankofa, Angré 8e tranche, Cocody, Abidjan. Espace culturel : art, bibliothèque, actualités et boutique. Appelez le 07 88 61 62 62 ou écrivez-nous.",
+    "Maison Sankofa, Cocody — 166 Logements (Cité des Arts), près de l'INSAAC, Abidjan. Espace culturel : art, bibliothèque, actualités et boutique. Appelez le 07 88 61 62 62.",
 })
 
 const config = useRuntimeConfig()
@@ -37,7 +37,7 @@ const faq = [
   {
     title: 'Où se trouve la Maison Sankofa ?',
     content:
-      "Nous sommes à Angré 8e tranche, Cocody, Abidjan — à quelques minutes du carrefour Angré. Appelez-nous au 07 88 61 62 62 et on vous guide pas à pas.",
+      "Nous sommes à Cocody, 166 Logements (Cité des Arts), Bâtiment F, Appartement 93, près de l'INSAAC. Appelez-nous au 07 88 61 62 62 et on vous guide pas à pas.",
   },
   {
     title: 'Quels sont vos horaires ?',
@@ -69,7 +69,7 @@ const faq = [
         <span class="eyebrow">Contact & accès</span>
         <h1 class="page__title">Venez nous voir,<br />c'est chez nous</h1>
         <p class="page__lead">
-          Un espace culturel au cœur d'Angré, Cocody, où petits et grands se retrouvent pour
+          Un espace culturel à Cocody, près de l'INSAAC, où petits et grands se retrouvent pour
           lire, écouter et transmettre. Voici tout ce qu'il faut pour nous trouver et nous joindre.
         </p>
       </div>
@@ -82,7 +82,7 @@ const faq = [
           <MskCard variant="elevated" class="contact-block">
             <h3>Nous trouver</h3>
             <ul class="contact-list">
-              <li><span aria-hidden="true">📍</span> Angré 8e tranche, Cocody — Abidjan, Côte d'Ivoire</li>
+              <li><span aria-hidden="true">📍</span> 166 Logements (Cité des Arts), Bât. F, Apt 93, près de l'INSAAC — Cocody, Abidjan</li>
               <li>
                 <span aria-hidden="true">✆</span>
                 <a :href="`tel:${config.public.phoneLink}`" class="text-or">{{ config.public.phone }}</a>
@@ -111,7 +111,7 @@ const faq = [
               <MskButton :href="config.public.mapsDirections" target="_blank" size="sm">
                 🧭 Ouvrir l'itinéraire
               </MskButton>
-              <small>Angré 8e tranche, Cocody — 5.345322, -4.000585</small>
+              <small>166 Logements (Cité des Arts), Bât. F, Apt 93 — près de l'INSAAC</small>
             </div>
           </MskCard>
 

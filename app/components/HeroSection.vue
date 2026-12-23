@@ -5,6 +5,8 @@ const stats = [
   { value: '10+', label: "Objets d'art ivoirien en vente" },
   { value: '3', label: 'Racines · Culture · Société' },
 ]
+
+const config = useRuntimeConfig()
 </script>
 
 <template>
@@ -18,6 +20,9 @@ const stats = [
         <h1 class="hero__title">
           Maison <span class="text-or">Sankofa</span>
         </h1>
+        <p class="hero__address">
+          <span aria-hidden="true">📍</span> {{ config.public.address }}
+        </p>
         <p class="hero__subtitle">
           Un espace culturel situé à Cocody où on vient parler d'art, de notre culture et de la
           société, en se reconnectant à nos racines.
@@ -90,8 +95,26 @@ const stats = [
   &__title {
     font-size: clamp(38px, 5.4vw, 62px);
     font-weight: 800;
-    margin: 18px 0 20px;
+    margin: 18px 0 12px;
     letter-spacing: -0.01em;
+  }
+
+  &__address {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 16px;
+    border-radius: 999px;
+    border: 1px solid var(--msk-line);
+    background: var(--msk-or-soft);
+    color: var(--msk-text-2);
+    font-size: 13.5px;
+    font-weight: 500;
+    margin-bottom: 18px;
+
+    span {
+      color: var(--msk-or);
+    }
   }
 
   &__subtitle {

@@ -19,7 +19,7 @@ const config = useRuntimeConfig()
               Nous suivre sur Instagram
             </MskButton>
           </div>
-          <p class="cta__note">Angré 8e tranche, Cocody — Abidjan · Entrée libre nos dimanches culturels</p>
+          <p class="cta__note">166 Logements (Cité des Arts), Bât. F — près de l'INSAAC, Cocody · Entrée libre nos dimanches culturels</p>
         </div>
       </MskCard>
     </div>

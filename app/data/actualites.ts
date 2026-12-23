@@ -42,7 +42,7 @@ export const posts: SankofaPost[] = [
       "Un enfant qui lit des histoires où il se reconnaît lit plus, et mieux. C'est toute la force de la littérature ivoirienne jeunesse : nos quartiers, nos plats, nos langues, nos rires y sont déjà.",
       "Pour les tout-petits, commencez par les albums illustrés : Agogô, Akissi, les comptes de nos campagnes. Pour les ados : Aya de Yopougon est une entrée irrésistible dans la BD africaine.",
       "Et pour toute la famille, les ouvrages d'histoire de la Côte d'Ivoire racontent, loin des manuels, le voyage de nos peuples et de nos royaumes.",
-      "Notre bibliothèque à Angré prêt sur place et oriente chaque lecteur selon son âge et sa curiosité. Passez nous voir !",
+      "Notre bibliothèque à Cocody prête sur place et oriente chaque lecteur selon son âge et sa curiosité. Passez nous voir !",
     ],
   },
   {
@@ -57,7 +57,7 @@ export const posts: SankofaPost[] = [
     image: '/images/event-causerie.svg',
     content: [
       "Une causerie, ce n'est pas une conférence. Ici, l'auteur ne fait pas cours : il raconte, il écoute, il répond.",
-      "Avec Patrice Koffi, nous avons compris que le public d'Angré voulait du vrai dialogue — sur son parcours, ses doutes, ses sujets et ce que l'écriture change dans une vie.",
+      "Avec Patrice Koffi, nous avons compris que le public d'Abidjan voulait du vrai dialogue — sur son parcours, ses doutes, ses sujets et ce que l'écriture change dans une vie.",
       "Entrée libre, café de chez nous, questions ouvertes : la causerie devient un rituel du quartier, où les lecteurs retrouvent leurs voisins.",
       "Le prochain rendez-vous est toujours sur notre agenda. Venez poser vos questions !",
     ],
