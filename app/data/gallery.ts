@@ -13,7 +13,7 @@ export const gallery: GalleryItem[] = [
     category: 'Espaces',
     description:
       "Fauteuils sankofa sculptés, djembé et coussins kente : le cœur de la Maison, où l'on parle d'art, de culture et de société.",
-    image: '/images/hero-salon.svg',
+    image: '/images/hero-real.png',
   },
   {
     id: 'bibliotheque',

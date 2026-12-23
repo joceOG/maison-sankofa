@@ -38,7 +38,7 @@ const config = useRuntimeConfig()
 
       <div class="hero__media">
         <div class="hero__frame">
-          <img src="/images/hero-salon.svg" alt="L'espace de parole de la Maison Sankofa : fauteuils sankofa sculptés, djembé et bibliothèque ivoirienne" />
+          <img src="/images/hero-real.png" alt="L'espace de parole de la Maison Sankofa : fauteuils sankofa sculptés, djembé et bibliothèque ivoirienne" />
           <div class="hero__frame-badge">
             <MskBadge tone="or">L'espace de parole — Maison Sankofa</MskBadge>
           </div>
