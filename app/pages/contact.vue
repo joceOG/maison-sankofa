@@ -69,8 +69,8 @@ const faq = [
         <span class="eyebrow">Contact & accès</span>
         <h1 class="page__title">Venez nous voir,<br />c'est chez nous</h1>
         <p class="page__lead">
-          Un espace chaleureux au cœur d'Angré où petits et grands se retrouvent pour jouer,
-          lire et transmettre. Voici tout ce qu'il faut pour nous trouver et nous joindre.
+          Un espace culturel au cœur d'Angré, Cocody, où petits et grands se retrouvent pour
+          lire, écouter et transmettre. Voici tout ce qu'il faut pour nous trouver et nous joindre.
         </p>
       </div>
     </header>
@@ -93,6 +93,26 @@ const faq = [
                 <a :href="config.public.instagram" target="_blank" rel="noopener" class="text-or">@maison_sankofa_ci</a>
               </li>
             </ul>
+          </MskCard>
+
+          <!-- Carte Google Maps -->
+          <MskCard variant="gold-border" class="contact-block map-card">
+            <h3>La carte</h3>
+            <div class="map-card__frame">
+              <iframe
+                :src="config.public.mapsEmbed"
+                title="Localisation de la Maison Sankofa sur Google Maps"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                allowfullscreen
+              />
+            </div>
+            <div class="map-card__actions">
+              <MskButton :href="config.public.mapsDirections" target="_blank" size="sm">
+                🧭 Ouvrir l'itinéraire
+              </MskButton>
+              <small>Angré 8e tranche, Cocody — 5.345322, -4.000585</small>
+            </div>
           </MskCard>
 
           <MskCard variant="elevated" class="contact-block">
@@ -227,6 +247,39 @@ const faq = [
   li > span:first-child {
     color: var(--msk-or);
     flex-shrink: 0;
+  }
+}
+
+.map-card {
+  :deep(.msk-card__body) {
+    padding: 18px 22px 20px;
+  }
+
+  &__frame {
+    border-radius: var(--msk-r);
+    overflow: hidden;
+    border: 1px solid var(--msk-line-soft);
+    margin: 6px 0 14px;
+
+    iframe {
+      display: block;
+      width: 100%;
+      height: 260px;
+      border: 0;
+      filter: saturate(0.85);
+    }
+  }
+
+  &__actions {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    flex-wrap: wrap;
+
+    small {
+      color: var(--msk-text-3);
+      font-size: 12.5px;
+    }
   }
 }
 

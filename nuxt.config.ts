@@ -44,13 +44,17 @@ export default defineNuxtConfig({
     },
   },
 
-  runtimeConfig: {
+    runtimeConfig: {
     public: {
       // Contact Maison Sankofa (Angre, Cocody - Abidjan)
       phone: '07 88 61 62 62',
       phoneLink: '+2250788616262',
       instagram: 'https://www.instagram.com/maison_sankofa_ci',
       email: 'contact@maisonsankofa.ci',
+      // Localisation Google Maps (Angré 8e tranche, Cocody — Maison Sankofa)
+      mapsEmbed: 'https://maps.google.com/maps?q=5.345322,-4.000585&z=16&hl=fr&output=embed',
+      mapsDirections:
+        'https://www.google.com/maps/dir/?api=1&destination=5.345322,-4.000585&destination_place_id=0xfc1eb569064803b:0xfe8f3ec7ff5797ea',
     },
   },
 })
