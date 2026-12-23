@@ -14,14 +14,13 @@ const stats = [
 
     <div class="container hero__inner">
       <div class="hero__content">
-        <span class="eyebrow">Maison Sankofa — Cocody, Abidjan</span>
+        <span class="eyebrow">Cocody, Abidjan</span>
         <h1 class="hero__title">
-          Un espace de parole.<br /><span class="text-or">Un retour aux racines.</span>
+          Maison <span class="text-or">Sankofa</span>
         </h1>
         <p class="hero__subtitle">
-          Maison Sankofa est un espace culturel situé à Cocody, où l'on vient parler d'art, de
-          notre culture et de la société, en se reconnectant à nos racines. Lire, écouter,
-          échanger — autour de l'arbre à palabres.
+          Un espace culturel situé à Cocody où on vient parler d'art, de notre culture et de la
+          société, en se reconnectant à nos racines.
         </p>
         <div class="hero__actions">
           <MskButton to="/actualite" size="lg">Notre actualité</MskButton>
