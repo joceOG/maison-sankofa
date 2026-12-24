@@ -16,6 +16,47 @@ export const productCategories = ['Tout', 'Bois', 'Textile', 'Accessoires', 'Dé
 
 export const products: SankofaProduct[] = [
   {
+    id: 'tote-bag-akan',
+    name: 'Tote bag Akan — Symboles de royauté',
+    category: 'Textile',
+    price: 5000,
+    description:
+      "Couronne d'or, tam-tam, peigne, oiseau sankofa et perles : les insignes du peuple Akan sérigraphiés sur toile écrue. Épaisses anses, format cabas.",
+    image: '/images/sac-akan.png',
+    stock: true,
+    badge: 'Nouveau',
+  },
+  {
+    id: 'tote-bag-malinke',
+    name: 'Tote bag « Je suis Malinké »',
+    category: 'Textile',
+    price: 5000,
+    description:
+      "Le masque Malinké en bois doré et la fierté d'appartenance, sérigraphiés sur toile écrue. À porter chaque jour, en ville comme à la Maison.",
+    image: '/images/sac-malinke.png',
+    stock: true,
+  },
+  {
+    id: 'tote-bag-bete',
+    name: 'Tote bag « Je suis Bété »',
+    category: 'Textile',
+    price: 5000,
+    description:
+      "Le célèbre masque Bété, en bronze et bois patiné : l'identité assumée, sur une toile solide et épurée.",
+    image: '/images/sac-bete.png',
+    stock: true,
+  },
+  {
+    id: 'tote-bag-nzema',
+    name: 'Tote bag N’Zema',
+    category: 'Textile',
+    price: 5000,
+    description:
+      "Le symbole N'Zema gravé, signature culturelle du peuple Nzema — une toile écrue au dessin intemporel.",
+    image: '/images/sac-nzima.png',
+    stock: true,
+  },
+  {
     id: 'porte-cle-bois',
     name: "Porte-clé africain en bois",
     category: 'Bois',
@@ -89,47 +130,6 @@ export const products: SankofaProduct[] = [
     description:
       "Perles d'argile traditionnelles aux couleurs de la terre ivoirienne. Montage élastique, taille unique.",
     image: '/images/produit-bracelet.svg',
-    stock: true,
-  },
-  {
-    id: 'tote-bag-akan',
-    name: 'Tote bag Akan — Symboles de royauté',
-    category: 'Textile',
-    price: 5000,
-    description:
-      "Couronne d'or, tam-tam, peigne, oiseau sankofa et perles : les insignes du peuple Akan sérigraphiés sur toile écrue. Épaisses anses, format cabas.",
-    image: '/images/sac-akan.png',
-    stock: true,
-    badge: 'Nouveau',
-  },
-  {
-    id: 'tote-bag-malinke',
-    name: 'Tote bag « Je suis Malinké »',
-    category: 'Textile',
-    price: 5000,
-    description:
-      "Le masque Malinké en bois doré et la fierté d'appartenance, sérigraphiés sur toile écrue. À porter chaque jour, en ville comme à la Maison.",
-    image: '/images/sac-malinke.png',
-    stock: true,
-  },
-  {
-    id: 'tote-bag-bete',
-    name: 'Tote bag « Je suis Bété »',
-    category: 'Textile',
-    price: 5000,
-    description:
-      "Le célèbre masque Bété, en bronze et bois patiné : l'identité assumée, sur une toile solide et épurée.",
-    image: '/images/sac-bete.png',
-    stock: true,
-  },
-  {
-    id: 'tote-bag-nzema',
-    name: 'Tote bag N’Zema',
-    category: 'Textile',
-    price: 5000,
-    description:
-      "Le symbole N'Zema gravé, signature culturelle du peuple Nzema — une toile écrue au dessin intemporel.",
-    image: '/images/sac-nzima.png',
     stock: true,
   },
   {

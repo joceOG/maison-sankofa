@@ -10,7 +10,7 @@ useSeoMeta({
 })
 
 const upcoming = events.filter((e) => !e.past).slice(0, 3)
-const shopPreview = products.filter((p) => p.badge).slice(-4)
+const shopPreview = products.filter((p) => p.badge).slice(0, 4)
 
 const parcours = [
   {
