@@ -16,7 +16,7 @@ const cols = [
     title: 'Découvrir',
     links: [
       { to: '/galerie', label: 'Galerie' },
-      { to: '/actualite', label: 'Actualité' },
+      { to: '/actualite', label: 'Actualité / Événements' },
       { to: '/bibliotheque', label: 'Bibliothèque' },
     ],
   },

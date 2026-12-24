@@ -15,7 +15,7 @@ const spaces = [
   {
     to: '/actualite',
     icon: '🎭',
-    title: 'Événements',
+    title: 'Actualité / Événements',
     text: "Causeries littéraires, immersions culturelles (langues, devinettes, danses & rythmes), théâtre-histoires et escapades nature au Banco.",
   },
 ]

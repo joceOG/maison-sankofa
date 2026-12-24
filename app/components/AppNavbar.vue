@@ -7,7 +7,7 @@ const links = [
   { to: '/', label: 'Accueil' },
   { to: '/galerie', label: 'Galerie' },
   { to: '/articles', label: 'Articles' },
-  { to: '/actualite', label: 'Actualité' },
+  { to: '/actualite', label: 'Actualité / Événements' },
   { to: '/contact', label: 'Contact' },
 ]
 
