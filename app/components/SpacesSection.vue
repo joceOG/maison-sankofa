@@ -7,16 +7,16 @@ const spaces = [
     text: "Plus de 200 ouvrages : BD (Aya de Yopougon, Akissi), livres d'histoire de la Côte d'Ivoire, albums jeunesse et contes — pour enfants et adultes.",
   },
   {
-    to: '/actualite',
-    icon: '🎭',
-    title: 'Actualité',
-    text: "Causeries littéraires, immersions culturelles (langues, devinettes, danses & rythmes), théâtre-histoires et escapades nature au Banco.",
-  },
-  {
     to: '/articles',
     icon: '🧺',
     title: 'Boutique',
     text: "Objets d'art en vente : porte-clés africains en bois, T-shirts, statuettes, tissus wax et pièces d'artisanat. Commande simple par WhatsApp.",
+  },
+  {
+    to: '/actualite',
+    icon: '🎭',
+    title: 'Événements',
+    text: "Causeries littéraires, immersions culturelles (langues, devinettes, danses & rythmes), théâtre-histoires et escapades nature au Banco.",
   },
 ]
 </script>
