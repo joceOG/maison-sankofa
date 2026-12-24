@@ -4,10 +4,10 @@ import { gallery, galleryCategories, type GalleryItem } from '~/data/gallery'
 useSeoMeta({
   title: 'Galerie',
   description:
-    "Galerie de la Maison Sankofa : les livres, les espaces et les jeux — en photos et en images d'artisanat.",
+    "Galerie de la Maison Sankofa — la Maison en aperçu : nos espaces, notre bibliothèque (livres) et nos jeux, en images.",
 })
 
-const active = ref<'Livres' | 'Espaces' | 'Jeux' | null>(null)
+const active = ref<'Bibliothèque' | 'Espaces' | 'Jeux' | null>(null)
 
 const filtered = computed(() =>
   active.value ? gallery.filter((g) => g.category === active.value) : gallery,
@@ -25,10 +25,10 @@ const selected = ref<GalleryItem | null>(null)
     <header class="page__hero pattern-akan">
       <div class="container">
         <span class="eyebrow">Galerie</span>
-        <h1 class="page__title">La Maison en images</h1>
+        <h1 class="page__title">La Maison en aperçu</h1>
         <p class="page__lead">
-          Un aperçu de notre univers, classé en trois onglets : les livres de la bibliothèque,
-          nos espaces de parole, et les jeux d'artisanat ivoirien.
+          Un aperçu de notre univers, classé en trois onglets : nos espaces, notre collection
+          (la bibliothèque, dédiée aux livres), nos jeux.
         </p>
       </div>
     </header>

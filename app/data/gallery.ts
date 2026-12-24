@@ -1,7 +1,7 @@
 export interface GalleryItem {
   id: string
   title: string
-  category: 'Livres' | 'Espaces' | 'Jeux'
+  category: 'Bibliothèque' | 'Espaces' | 'Jeux'
   description: string
   image: string
 }
@@ -18,7 +18,7 @@ export const gallery: GalleryItem[] = [
   {
     id: 'bibliotheque',
     title: "La bibliothèque ivoirienne",
-    category: 'Livres',
+    category: 'Bibliothèque',
     description:
       "Plus de 200 ouvrages : Aya de Yopougon, histoire de la Côte d'Ivoire, albums jeunesse et contes.",
     image: '/images/photo-bibliotheque.svg',
@@ -26,7 +26,7 @@ export const gallery: GalleryItem[] = [
   {
     id: 'lecture-partagee',
     title: 'Lecture partagée',
-    category: 'Livres',
+    category: 'Bibliothèque',
     description:
       "Chaque semaine, les enfants découvrent les histoires qui parlent de nous, à voix haute et en famille.",
     image: '/images/photo-lecture.svg',
@@ -49,6 +49,6 @@ export const gallery: GalleryItem[] = [
   },
 ]
 
-export const galleryCategories = ['Livres', 'Espaces', 'Jeux'] as const
+export const galleryCategories = ['Espaces', 'Bibliothèque', 'Jeux'] as const
 
 export const useGallery = () => gallery
