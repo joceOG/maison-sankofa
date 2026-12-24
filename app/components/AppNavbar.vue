@@ -29,7 +29,7 @@ onUnmounted(() => window.removeEventListener('scroll', onScroll))
         <img src="/images/logo-sankofa.svg" alt="" class="nav__logo" />
         <span class="nav__brand-text">
           <strong>Maison Sankofa</strong>
-          <small>Préserver · Transmettre · Anticiper</small>
+          <small>Art · Culture · Société</small>
         </span>
       </nuxt-link>
 
