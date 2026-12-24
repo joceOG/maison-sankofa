@@ -4,10 +4,10 @@ import { gallery, galleryCategories, type GalleryItem } from '~/data/gallery'
 useSeoMeta({
   title: 'Galerie',
   description:
-    "Galerie de la Maison Sankofa — la Maison en aperçu : nos espaces, notre bibliothèque (livres) et nos jeux, en images.",
+    "Galerie de la Maison Sankofa — la Maison en aperçu : nos espaces, notre collection d'art sankofa et nos jeux, en images.",
 })
 
-const active = ref<'Bibliothèque' | 'Espaces' | 'Jeux' | null>(null)
+const active = ref<'Collection' | 'Espaces' | 'Jeux' | null>(null)
 
 const filtered = computed(() =>
   active.value ? gallery.filter((g) => g.category === active.value) : gallery,
@@ -28,7 +28,8 @@ const selected = ref<GalleryItem | null>(null)
         <h1 class="page__title">La Maison en aperçu</h1>
         <p class="page__lead">
           Un aperçu de notre univers, classé en trois onglets : nos espaces, notre collection
-          (la bibliothèque, dédiée aux livres), nos jeux.
+          d'art sankofa, nos jeux. Les livres, eux, ont leur onglet dédié dans le menu :
+          la <nuxt-link to="/bibliotheque" class="text-or">Bibliothèque</nuxt-link>.
         </p>
       </div>
     </header>

@@ -4,7 +4,7 @@ import { books, useBooks } from '~/data/books'
 useSeoMeta({
   title: 'Bibliothèque',
   description:
-    "La bibliothèque de la Maison Sankofa : Aya de Yopougon, Akissi, l'histoire de la Côte d'Ivoire, albums jeunesse et contes. Plus de 200 ouvrages à Cocody, Abidjan.",
+    "La Bibliothèque de la Maison Sankofa — onglet principal dédié aux livres : Aya de Yopougon, Akissi, l'histoire de la Côte d'Ivoire, albums jeunesse et contes. Plus de 200 ouvrages à Cocody, Abidjan.",
 })
 
 const categories = ['Tous', 'BD', 'Histoire', 'Jeunesse', 'Roman', 'Conte']
@@ -19,11 +19,11 @@ const filtered = computed(() =>
   <div class="page">
     <header class="page__hero pattern-akan">
       <div class="container">
-        <span class="eyebrow">Nos espaces — La bibliothèque</span>
+        <span class="eyebrow">Onglet principal — La bibliothèque</span>
         <h1 class="page__title">Lire la Côte d'Ivoire<br />à nos enfants</h1>
         <p class="page__lead">
-          Notre grande étagère accueille plus de 200 ouvrages qui racontent notre pays : les
-          aventures d'Aya à Yopougon, l'histoire de la Côte d'Ivoire, les contes de nos
+          Bienvenue dans notre collection de livres : plus de 200 ouvrages qui racontent notre
+          pays. Les aventures d'Aya à Yopougon, l'histoire de la Côte d'Ivoire, les contes de nos
           campagnes et les albums qui font rire les petits. Lecture sur place, matinées
           littéraires et ateliers d'écriture toute l'année.
         </p>
